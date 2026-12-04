@@ -1,0 +1,1 @@
+An AI-powered inventory management application built using Python, SQLite, LangChain, Gemini AI, and Streamlit. It allows users to manage inventory through natural language conversations instead of manually executing database queries.
