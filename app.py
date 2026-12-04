@@ -14,7 +14,7 @@ st.set_page_config(
     page_icon="📦",
     layout="wide"
 )
-
+st.success("Your Streamlit app is running successfully!")
 
 st.markdown("""
 <style>

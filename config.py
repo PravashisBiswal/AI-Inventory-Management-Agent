@@ -3,6 +3,7 @@ from dotenv import load_dotenv
 import streamlit as st
 load_dotenv()
 
+
 try:
     api_key = st.secrets["GOOGLE_API_KEY"]
 except Exception:
